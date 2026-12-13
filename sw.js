@@ -1,6 +1,6 @@
-const VERSION='v0.25.0a', CACHE='sfx-generator-v0250a';
+const VERSION='v0.25.1', CACHE='sfx-generator-v0251';
 const ROOT=self.registration.scope;
-const FILES=['index.html','manifest.webmanifest','icon.png'];
+const FILES=["index.html", "manifest.webmanifest", "icon.png", "icon-512.png", "apple-touch-icon.png", "brand-symbol.png", "brand-wordmark.png", "brand-wordmark-light.png", "brand-stacked.png", "brand-stacked-light.png"];
 const urls=FILES.map(f=>new URL(f,ROOT).href);
 self.addEventListener('install',event=>event.waitUntil((async()=>{
   const responses=await Promise.all(urls.map(async u=>{const r=await fetch(new Request(u,{cache:'reload'}));if(!r.ok)throw Error('Cannot cache '+u);return r}));
