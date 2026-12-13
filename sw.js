@@ -1,8 +1,8 @@
-const VERSION='v0.27.1';
+const VERSION='v0.27.2';
 const ROOT=self.registration.scope;
 // CacheStorage is shared by same-origin paths. Keep each install isolated.
 const PREFIX='freqraft-'+encodeURIComponent(ROOT)+'-';
-const CACHE=PREFIX+'v0271';
+const CACHE=PREFIX+'v0272';
 const FILES=["index.html", "manifest.webmanifest", "icon.png", "icon-512.png", "apple-touch-icon.png", "brand-symbol.png", "brand-wordmark.png", "brand-wordmark-light.png", "brand-stacked.png", "brand-stacked-light.png"];
 const urls=FILES.map(f=>new URL(f,ROOT).href);
 self.addEventListener('install',event=>event.waitUntil((async()=>{
